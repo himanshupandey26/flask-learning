@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+myenv/
+venv/
+
+# Python generated files
+*.pyc
+__pycache__/
+*.egg-info/
+build/
+dist/
+
+# Flask specific
+instance/
+.webassets-cache/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and OS specific files
+.DS_Store
+.vscode/
+.idea/
+*.swp
