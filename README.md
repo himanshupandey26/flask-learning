@@ -1,7 +1,25 @@
-## 🧠 Flask Learning Journey
+<!-- 🌐 Banner -->
+<p align="center">
+  <img src="https://via.placeholder.com/1000x250.png?text=Mastering+Flask+in+2025+🚀" alt="Flask Journey 2025 Banner" />
+</p>
 
-Welcome to my Flask learning repository!
-This repo covers everything from **Flask basics to full-stack integration**, helping you build scalable, production-ready web applications with Python.
+<h1 align="center">🔥 Flask Journey 2025</h1>
+<p align="center">
+  <b>Your complete guide to mastering Flask — from basics to full-stack development.</b>
+</p>
+
+<p align="center">
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python" alt="Python"></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-3.x-black?logo=flask" alt="Flask"></a>
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+  <img src="https://img.shields.io/badge/Status-Learning%20In%20Progress-yellow" alt="Status">
+</p>
+
+---
+
+## 🧭 Overview  
+This repository documents my **hands-on journey** in mastering Flask — the lightweight yet powerful Python web framework.  
+It includes structured notes, concepts, and mini-projects designed for both **beginners and aspiring backend developers**.
 
 ---
 
@@ -19,6 +37,22 @@ This repo covers everything from **Flask basics to full-stack integration**, hel
 * 🔹 **Full Stack Development with Flask** — Combine backend + frontend for complete web apps.
 
 ---
+
+## 🗂️ Learning Phases  
+
+| Phase | Topic | Outcome |
+|-------|--------|----------|
+| 0️⃣ | Web Foundations | HTTP, servers, requests, responses |
+| 1️⃣ | Flask Basics | Routes, methods, `@app.route` |
+| 2️⃣ | Templates | Dynamic rendering using Jinja2 |
+| 3️⃣ | Forms | User input validation (Flask-WTF) |
+| 4️⃣ | Structure | Blueprints, modular coding |
+| 5️⃣ | Database | SQLAlchemy & CRUD |
+
+---
+
+
+
 
 ### ⚙️ Setup Instructions
 
@@ -74,5 +108,12 @@ This repo covers everything from **Flask basics to full-stack integration**, hel
 
 **Himanshu Pandey**
 B.Tech CSE (AI & ML) | Developer | Learner
+
+---
+
+
+<p align="center">
+  ⭐ If you find this repo helpful, consider starring it — small clicks, big motivation!
+</p>
 
 ---
