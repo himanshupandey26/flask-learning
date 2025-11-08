@@ -1,8 +1,4 @@
 <!-- 🌐 Banner -->
-<p align="center">
-  <img src="https://via.placeholder.com/1000x250.png?text=Mastering+Flask+in+2025+🚀" alt="Flask Journey 2025 Banner" />
-</p>
-
 <h1 align="center">🔥 Flask Journey 2025</h1>
 <p align="center">
   <b>Your complete guide to mastering Flask — from basics to full-stack development.</b>
