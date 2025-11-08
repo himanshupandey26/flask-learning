@@ -1,4 +1,4 @@
-from flask import Flask
+from flask import Flask, request
 
 
 # Create a Flask app instance
@@ -20,3 +20,10 @@ def about():
 @app.route("/contact")
 def contact():
     return "This is the contact page"
+
+@app.route("/submit",methods=['GET','POST'])
+def submit():
+    if request.method == 'POST':
+        return "You send data."
+    else :
+        return "Your are only viewing the form"
